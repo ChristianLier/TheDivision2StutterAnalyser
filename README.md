@@ -283,4 +283,4 @@ tracepoints (needs sudo).
 
 ## License
 
-Add the license of your choice before publishing.
+MIT License
